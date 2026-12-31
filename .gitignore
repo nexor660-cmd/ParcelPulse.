@@ -1,0 +1,38 @@
+# Secrets and environment files
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*secret*
+*credentials*
+
+# Terraform (state holds sensitive values — never commit)
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+!example.tfvars
+crash.log
+
+# dbt local profiles and build outputs
+dbt/target/
+dbt/dbt_packages/
+dbt/logs/
+profiles.yml
+
+# Python, Spark, and local data
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
+*.parquet
+*.csv
+spark-warehouse/
+metastore_db/
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
